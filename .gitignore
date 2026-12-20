@@ -1,0 +1,26 @@
+# ===== 构建产物 =====
+BetterEditor/bin/
+BetterEditor/obj/
+BetterEditor/build_out/
+*.user
+*.suo
+.vs/
+
+# ===== 运行期数据（游戏内生成，不随仓库分发） =====
+BetterEditor/clipboard.json
+BetterEditor/clipboard.json.bak
+BetterEditor/history.json
+BetterEditor/history_settings.json
+BetterEditor/more.json
+BetterEditor/backup_settings.json
+BetterEditor/splice_clips.json
+BetterEditor/splice_clip.json
+BetterEditor/splice_cache/
+
+# ===== 发布包（见 GitHub Releases） =====
+*.zip
+
+# ===== 系统杂项 =====
+.DS_Store
+Thumbs.db
+desktop.ini

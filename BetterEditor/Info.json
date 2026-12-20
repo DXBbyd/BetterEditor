@@ -1,0 +1,9 @@
+{
+  "Id": "BetterEditor",
+  "DisplayName": "BetterEditer（更好的编辑器）",
+  "Author": "WorkBuddy",
+  "Version": "1.1.1",
+  "ManagerVersion": "0.22.14.0",
+  "AssemblyName": "BetterEditor.dll",
+  "EntryMethod": "BetterEditor.Main.Load"
+}
